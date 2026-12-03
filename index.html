@@ -504,7 +504,7 @@ function Header({ scrolled }) {
   return (
     <header id="hd" className={scrolled ? 'on' : ''}>
       <nav className="nav" aria-label="Main">
-        <a className="brand" href="#top"><img src={LOGO} alt="Filipino VA Central logo" />Filipino <b>VA</b> Central</a>
+        <a className="brand" href="#top"><img src={LOGO} alt="Filipino VA Central logo" /><span>Filipino <b>VA</b> Central</span></a>
         <div className="links"><a href="#offer">What we offer</a><a href="#roles">VA roles</a><a href="#path">Your path</a><a href="#blog">Tips &amp; blog</a><a href="#faq">FAQ</a></div>
         <a className="btn red" href="#apply">Apply now</a>
       </nav>
@@ -722,7 +722,7 @@ const Footer = () => (
     <div className="flag"></div>
     <footer><div className="wrap">
       <div className="fgrid">
-        <div><a className="brand" href="#top"><img src={LOGO} alt="" />Filipino <b>VA</b> Central</a><p>Jobs. Skills. Careers. Community. Helping Filipino virtual assistants build careers that reach the world.</p></div>
+        <div><a className="brand" href="#top"><img src={LOGO} alt="" /><span>Filipino <b>VA</b> Central</span></a><p>Jobs. Skills. Careers. Community. Helping Filipino virtual assistants build careers that reach the world.</p></div>
         <div><h4>Explore</h4><ul><li><a href="#offer">What we offer</a></li><li><a href="#roles">VA roles</a></li><li><a href="#path">Your path</a></li><li><a href="#tracks">Your stage</a></li></ul></div>
         <div><h4>Community</h4><ul><li><a href="#apply">Apply now</a></li><li><a href="#blog">Tips &amp; blog</a></li><li><a href="#faq">FAQ</a></li><li><a href={FB_URL} target="_blank" rel="noopener">Facebook</a></li></ul></div>
       </div>
